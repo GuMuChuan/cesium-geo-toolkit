@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cesium Geo Toolkit — 3D Measurement &amp; Visualization</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="cesiumContainer"></div>
+
+    <div id="panel" class="panel">
+      <h1 class="panel-title">Cesium Geo Toolkit</h1>
+      <p class="panel-status" id="status">Initializing viewer…</p>
+
+      <div class="panel-tools" id="tools" hidden>
+        <div class="tool-group">
+          <span class="tool-group-label">Measure</span>
+          <button type="button" class="tool-button" id="btnMeasure" aria-pressed="false">
+            Distance
+          </button>
+          <button type="button" class="tool-button" id="btnArea" aria-pressed="false">
+            Area
+          </button>
+          <button type="button" class="tool-button" id="btnProfile" aria-pressed="false">
+            Elevation profile
+          </button>
+        </div>
+
+        <div class="tool-group">
+          <span class="tool-group-label">Draw &amp; edit</span>
+          <button type="button" class="tool-button" id="btnDrawPoint" aria-pressed="false">
+            Point
+          </button>
+          <button type="button" class="tool-button" id="btnDrawLine" aria-pressed="false">
+            Line
+          </button>
+          <button type="button" class="tool-button" id="btnDrawPolygon" aria-pressed="false">
+            Polygon
+          </button>
+          <button type="button" class="tool-button" id="btnExport">Export GeoJSON</button>
+        </div>
+
+        <div class="tool-group">
+          <span class="tool-group-label">Scenes</span>
+          <button type="button" class="tool-button" id="btnPoints" aria-pressed="false">
+            50k points
+          </button>
+          <button type="button" class="tool-button" id="btnTrack" aria-pressed="false">
+            Track playback
+          </button>
+        </div>
+
+        <button type="button" class="tool-button tool-button-wide" id="btnClear">
+          Clear all
+        </button>
+        <p class="panel-hint" id="hint"></p>
+      </div>
+
+      <div class="panel-chart" id="chart" hidden></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

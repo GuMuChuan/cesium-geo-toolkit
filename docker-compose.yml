@@ -1,0 +1,14 @@
+# One-command run:  docker compose up --build
+# Then open http://localhost:8080
+#
+# Optional: drop a Cesium ion token in a .env file (see .env.example) to unlock
+# world terrain. Without it the app serves OSM imagery on the ellipsoid.
+services:
+  toolkit:
+    build:
+      context: .
+      args:
+        VITE_CESIUM_ION_TOKEN: ${VITE_CESIUM_ION_TOKEN:-}
+    ports:
+      - "8080:80"
+    restart: unless-stopped

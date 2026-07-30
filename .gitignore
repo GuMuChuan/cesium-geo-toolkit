@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.vite/
+
+# Secrets — never commit. Use .env.example as the template.
+.env
+.env.local
+.env.*.local
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example

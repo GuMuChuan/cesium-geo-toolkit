@@ -1,0 +1,124 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+#cesiumContainer {
+  position: absolute;
+  inset: 0;
+}
+
+.panel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  min-width: 220px;
+  max-width: min(320px, calc(100vw - 24px));
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: rgba(18, 22, 28, 0.82);
+  backdrop-filter: blur(6px);
+  color: #f2f5f8;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.panel-title {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.panel-status {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #9fb0c0;
+}
+
+.panel-status[data-state='error'] {
+  color: #ff8f8f;
+}
+
+.panel-status[data-state='ready'] {
+  color: #7fdca4;
+}
+
+.panel-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tool-button {
+  flex: 1 1 auto;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f2f5f8;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tool-button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.tool-button:focus-visible {
+  outline: 2px solid #39d98a;
+  outline-offset: 2px;
+}
+
+.tool-button[aria-pressed='true'] {
+  border-color: #39d98a;
+  background: rgba(57, 217, 138, 0.18);
+  color: #d6ffe8;
+}
+
+.panel-hint {
+  flex: 1 1 100%;
+  margin: 0;
+  min-height: 2.6em;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9fb0c0;
+}
+
+.tool-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+}
+
+.tool-group-label {
+  flex: 1 1 100%;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6d7f90;
+}
+
+.tool-button-wide {
+  flex: 1 1 100%;
+}
+
+.panel-chart {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.panel-chart svg {
+  display: block;
+}

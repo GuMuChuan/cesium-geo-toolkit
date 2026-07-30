@@ -1,0 +1,33 @@
+{
+  "name": "cesium-geo-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable CesiumJS measurement, drawing and large-scale visualization tools",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "npm run build && wrangler dev",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.47.0",
+    "@eslint/js": "9.17.0",
+    "eslint": "9.17.0",
+    "globals": "15.14.0",
+    "playwright": "^1.48.2",
+    "vite": "^6.1.0",
+    "vite-plugin-static-copy": "2.2.0",
+    "vitest": "2.1.8",
+    "wrangler": "^4.114.0"
+  },
+  "dependencies": {
+    "cesium": "1.126.0"
+  },
+  "overrides": {
+    "@zip.js/zip.js": "2.7.62"
+  }
+}
